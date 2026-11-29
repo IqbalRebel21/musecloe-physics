@@ -1,0 +1,92 @@
+/* WRECKSMITH — style.css: a workshop bench look, dark steel header, warm wood toolbar. */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  background: #23262d;
+  color: #f2ede3;
+  font-family: "Trebuchet MS", "Segoe UI", Verdana, sans-serif;
+}
+#app { max-width: 1280px; margin: 0 auto; padding: 12px 16px 20px; }
+#hud {
+  display: flex;
+  gap: 18px;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  background: #2f333d;
+  border: 2px solid #4a4f5c;
+  border-radius: 12px;
+  padding: 12px 16px;
+}
+.title-block h1 {
+  font-size: 34px;
+  letter-spacing: 2px;
+  color: #ffd94a;
+  text-shadow: 0 2px 0 #7a5b00;
+}
+.tagline { font-size: 13px; color: #c8ccd4; margin-top: 2px; }
+#level-bar { display: flex; flex-direction: column; gap: 6px; }
+#level-bar button, .controls button {
+  background: #3c414d;
+  color: #f2ede3;
+  border: 1px solid #5a606e;
+  border-radius: 8px;
+  padding: 7px 12px;
+  font-size: 14px;
+  cursor: pointer;
+}
+#level-bar button.active, #toolbar button.active {
+  background: #ffd94a;
+  color: #23262d;
+  border-color: #ffd94a;
+  font-weight: bold;
+}
+.status-block { flex: 1; min-width: 300px; }
+#level-name { font-size: 20px; font-weight: bold; }
+#level-brief { font-size: 13px; color: #c8ccd4; margin: 2px 0 8px; }
+.status-row {
+  display: flex; gap: 18px;
+  font-size: 15px; font-weight: bold; color: #ffd94a;
+  margin-bottom: 8px;
+}
+#goal-banner {
+  background: #1d2026;
+  border-left: 5px solid #7ec8f2;
+  border-radius: 6px;
+  padding: 8px 12px;
+  font-size: 15px;
+  margin-bottom: 8px;
+}
+#goal-banner.won { border-left-color: #58d68d; background: #173324; }
+.controls { display: flex; gap: 6px; flex-wrap: wrap; }
+.controls button:hover, #level-bar button:hover { background: #4a4f5c; }
+#toolbar {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin: 12px 0;
+}
+#toolbar button {
+  background: #b07a3e;
+  color: #fff8ea;
+  border: 2px solid #7d5527;
+  border-radius: 10px;
+  padding: 9px 12px;
+  cursor: pointer;
+  text-align: left;
+  min-width: 108px;
+}
+#toolbar button b { display: block; font-size: 14px; }
+#toolbar button span { font-size: 12px; opacity: 0.9; }
+#toolbar button:hover { background: #c98f4a; }
+#toolbar button.active { background: #ffd94a; color: #23262d; border-color: #ffd94a; }
+main { border: 3px solid #4a4f5c; border-radius: 12px; overflow: hidden; }
+canvas { display: block; width: 100%; height: auto; background: #7ec8f2; }
+#help {
+  margin-top: 12px;
+  background: #2f333d;
+  border-radius: 10px;
+  padding: 10px 14px;
+  font-size: 13px;
+  line-height: 1.6;
+  color: #d5d9e0;
+}
+#help b { color: #ffd94a; }
